@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Dataset — MNIST is ~55 MB, re-downloads automatically
+data/
+*.gz
+*.idx
+*.ubyte
+
+# Model weights — retrain or store on Drive
+models/*.pt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

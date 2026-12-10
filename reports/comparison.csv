@@ -1,0 +1,3 @@
+model,params,acc_%,f1_%,val_%,sec/epoch,train_min,best_epoch
+CNN,468202,99.29,99.29,99.38,14.9,2.99,9
+RNN,559626,98.88,98.88,98.78,14.9,2.98,11

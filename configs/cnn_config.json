@@ -1,0 +1,16 @@
+{
+  "name": "cnn",
+  "dropout_fc": 0.5,
+  "dropout_head": 0.3,
+  "hidden": 128,
+  "seed": 42,
+  "batch_size": 128,
+  "epochs": 12,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "val_size": 5000,
+  "patience": 3,
+  "num_workers": 2,
+  "scheduler_factor": 0.5,
+  "scheduler_patience": 2
+}
